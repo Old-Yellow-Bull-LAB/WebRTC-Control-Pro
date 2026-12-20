@@ -1,24 +1,9 @@
 # WebRTC Control Pro
 
 <div align="center">
-<?xml version="1.0" encoding="utf-8"?>
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="200" height="200">
-  <defs>
-    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#4ade80"/>
-      <stop offset="50%" stop-color="#22c55e"/>
-      <stop offset="100%" stop-color="#15803d"/>
-    </linearGradient>
-
-    <mask id="starHole">
-      <rect width="100" height="100" fill="white"/>
-      <path d="M 50 8 C 58 35, 65 42, 92 50 C 65 58, 58 65, 50 92 C 42 65, 35 58, 8 50 C 35 42, 42 35, 50 8 Z" fill="black" transform="translate(22.5, 22.5) scale(0.55)"/>
-    </mask>
-  </defs>
-
-  <path d="M 50 8 C 58 35, 65 42, 92 50 C 65 58, 58 65, 50 92 C 42 65, 35 58, 8 50 C 35 42, 42 35, 50 8 Z" fill="url(#greenGrad)" mask="url(#starHole)"/>
-</svg>
+  <img src="https://raw.githubusercontent.com/Old-Yellow-Bull-LAB/WebRTC-Control-Pro/refs/heads/WebRTC-Control-Pro/ico.png" alt="WebRTC Control Pro Logo" width="200" height="200">
+  
+  [![License: GPL](https://img.shields.io/badge/License-GPL-blue.svg){target="_blank"}](https://www.gnu.org/licenses/gpl-3.0)
 </div>
 
 ####一个XPosed的模块，旨在防止WebRTC泄露。
