@@ -1,9 +1,9 @@
 # WebRTC Control Pro
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Old-Yellow-Bull-LAB/WebRTC-Control-Pro/refs/heads/WebRTC-Control-Pro/ico.png" alt="WebRTC Control Pro Logo" width="200" height="200">
+  <img src="https://github.com/Old-Yellow-Bull-LAB/WebRTC-Control-Pro/blob/WebRTC-Control-Pro/y (4).png" alt="WebRTC Control Pro Logo" width="200" height="200">
   
-  [![License: GPL](https://img.shields.io/badge/License-GPL-blue.svg){target="_blank"}](https://www.gnu.org/licenses/gpl-3.0)
+  [![License: GPL](https://img.shields.io/badge/License-GPL-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 </div>
 
 ####一个XPosed的模块，旨在防止WebRTC泄露。
