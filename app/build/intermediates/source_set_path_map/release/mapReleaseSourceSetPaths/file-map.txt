@@ -1,0 +1,7 @@
+oybl.webrtccontrol.app-pngs-0 /storage/emulated/0/AideProjects/WebrtcControl/app/build/generated/res/pngs/release
+oybl.webrtccontrol.app-resValues-1 /storage/emulated/0/AideProjects/WebrtcControl/app/build/generated/res/resValues/release
+oybl.webrtccontrol.app-packageReleaseResources-2 /storage/emulated/0/AideProjects/WebrtcControl/app/build/intermediates/incremental/release/packageReleaseResources/merged.dir
+oybl.webrtccontrol.app-packageReleaseResources-3 /storage/emulated/0/AideProjects/WebrtcControl/app/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
+oybl.webrtccontrol.app-release-4 /storage/emulated/0/AideProjects/WebrtcControl/app/build/intermediates/merged_res/release/mergeReleaseResources
+oybl.webrtccontrol.app-main-5 /storage/emulated/0/AideProjects/WebrtcControl/app/src/main/res
+oybl.webrtccontrol.app-release-6 /storage/emulated/0/AideProjects/WebrtcControl/app/src/release/res

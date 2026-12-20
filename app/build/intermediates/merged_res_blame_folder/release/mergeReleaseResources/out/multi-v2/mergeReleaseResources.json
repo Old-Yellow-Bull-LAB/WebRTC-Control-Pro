@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "oybl.webrtccontrol.app-release-4:/values_values.arsc.flat",
+            "map": [
+                {
+                    "source": "/storage/emulated/0/AideProjects/WebrtcControl/app/src/main/res/values/strings.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "81",
+                        "endOffsets": "132"
+                    }
+                }
+            ]
+        }
+    ]
+}

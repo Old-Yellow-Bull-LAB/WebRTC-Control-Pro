@@ -1,0 +1,13 @@
+# Webrtc Control — AIDE compatibility repair
+
+This archive is the **UI/app-selector build**, not a functioning LSPosed module.
+
+- Package: `oybl.webrtccontrol`
+- Java source; layouts are created programmatically, no layout XML.
+- Searchable app selector with system and user apps, checkboxes, saved selections.
+- Java listeners use anonymous classes rather than lambda expressions.
+- Removed the unresolved `io.github.libxposed:api:101.0.1` dependency and invalid `XposedModule` callback from the app build, because the previous AIDE project could not resolve that artifact and the callback was not a valid override.
+- `HookEntry.java` is a placeholder, **not** an LSPosed entry point.
+- AndroidManifest.xml is still required; it is not a layout file.
+
+Build the UI APK first. To add the real API 101 module entry, it must be built against a verified libxposed API artifact and repository supported by your AIDE/Gradle setup. Do not enable this placeholder as a module.

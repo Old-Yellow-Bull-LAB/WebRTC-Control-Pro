@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="module_description">WebRTC 网络信息隐私测试控制台 (Xposed API 82)</string>
+    <string name="xposed_activated">已激活</string>
+    <string name="xposed_unactivated">未激活</string>
+</resources>
