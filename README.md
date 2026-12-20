@@ -12,4 +12,4 @@
 
 #### 该模块仅供交流和学习使用，请勿用于非法用途。
 
-Copyright©️[Old Yellow Bull Laboratory][2021]-[2026]
+Copyright(C)[Old Yellow Bull Laboratory][2021]-[2026]
