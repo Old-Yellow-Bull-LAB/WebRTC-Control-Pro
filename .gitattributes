@@ -1,0 +1,6 @@
+app/* linguist-documentation=false
+app/* linguist-vendored=false
+build/* linguist-generated=true
+*.java linguist-language=Java
+*.kt linguist-language=Kotlin
+*.xml linguist-language=XML
